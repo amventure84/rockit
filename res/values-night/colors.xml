@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The phone's own Material colors, which follow the wallpaper. -->
+<resources>
+    <color name="surface">@android:color/system_surface_dark</color>
+    <color name="card">@android:color/system_surface_container_high_dark</color>
+    <color name="track">@android:color/system_surface_container_highest_dark</color>
+    <color name="slider_track">@android:color/system_secondary_container_dark</color>
+    <color name="on_surface">@android:color/system_on_surface_dark</color>
+    <color name="on_surface_dim">@android:color/system_on_surface_variant_dark</color>
+    <color name="outline">@android:color/system_outline_dark</color>
+    <color name="primary">@android:color/system_primary_dark</color>
+    <color name="on_primary">@android:color/system_on_primary_dark</color>
+    <color name="hero">@android:color/system_primary_container_dark</color>
+    <color name="on_hero">@android:color/system_on_primary_container_dark</color>
+    <bool name="light">false</bool>
+</resources>
